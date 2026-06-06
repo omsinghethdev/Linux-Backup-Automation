@@ -1,0 +1,7 @@
+2026-06-06 12:52:52 | INFO | Backup script started 
+2026-06-06 12:52:59 | INFO | Source selected: /Users/omkumarsingh/Desktop/ 
+2026-06-06 12:53:07 | INFO | Backup script started 
+2026-06-06 12:53:39 | INFO | Source selected: /Users/omkumarsingh/Desktop/LinuxProjects/ShellBridge/ 
+2026-06-06 12:53:54 | INFO | Destination selected: /Users/omkumarsingh/Desktop/Backups/ 
+2026-06-06 12:53:56 | INFO | Backup started 
+2026-06-06 12:53:56 | SUCCESS | Backup created: /Users/omkumarsingh/Desktop/Backups//ShellBridge_2026-06-06_12-53-56.tar 
